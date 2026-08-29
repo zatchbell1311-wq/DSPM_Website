@@ -1,0 +1,180 @@
+/* ============================================================
+   RESEARCH HONESTY SECTION
+   ============================================================ */
+
+.honesty {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.honesty__header {
+  max-width: var(--max-width-text);
+  margin-bottom: var(--space-10);
+}
+
+/* ---- Findings ---- */
+.honesty__findings {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  margin-bottom: var(--space-10);
+}
+
+.honesty__finding {
+  display: grid;
+  grid-template-columns: 40px 48px 1fr;
+  gap: var(--space-4);
+  align-items: flex-start;
+  padding: var(--space-5) var(--space-6);
+  border-radius: var(--radius-lg);
+  border: 1.5px solid transparent;
+  background: var(--color-bg-section);
+}
+
+.honesty__finding--positive {
+  border-color: rgba(5, 150, 105, 0.25);
+  background: var(--color-green-faint);
+}
+
+.honesty__finding--tradeoff {
+  border-color: rgba(26, 111, 206, 0.2);
+  background: var(--color-blue-faint);
+}
+
+.honesty__finding--scope {
+  border-color: var(--color-border-mid);
+  background: var(--color-bg-section);
+}
+
+.honesty__finding-num {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--color-text-faint);
+  padding-top: 3px;
+}
+
+.honesty__finding-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.honesty__finding--positive  .honesty__finding-icon { background: rgba(5, 150, 105, 0.15); color: var(--color-green); }
+.honesty__finding--tradeoff  .honesty__finding-icon { background: rgba(26, 111, 206, 0.12); color: var(--color-blue); }
+.honesty__finding--scope     .honesty__finding-icon { background: var(--color-bg-alt); color: var(--color-text-muted); }
+
+.honesty__finding-heading {
+  font-size: var(--text-base);
+  font-weight: 700;
+  color: var(--color-navy);
+  margin-bottom: var(--space-2);
+  line-height: var(--leading-snug);
+}
+
+.honesty__finding-text {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  line-height: var(--leading-relaxed);
+}
+
+/* ---- Limitations ---- */
+.honesty__limitations {
+  background: var(--color-bg-section);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  margin-bottom: var(--space-8);
+}
+
+.honesty__lim-header {
+  margin-bottom: var(--space-5);
+}
+
+.honesty__lim-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  list-style: none;
+}
+
+.honesty__lim-item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+}
+
+.honesty__lim-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--color-border-mid);
+  flex-shrink: 0;
+  margin-top: 7px;
+}
+
+.honesty__lim-item p {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  line-height: var(--leading-relaxed);
+}
+
+/* ---- Intent ---- */
+.honesty__intent {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-5);
+  padding: var(--space-6);
+  background: var(--color-bg-dark);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border-dark);
+}
+
+.honesty__intent-icon {
+  color: var(--color-blue-light);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.honesty__intent-heading {
+  font-size: var(--text-base);
+  font-weight: 700;
+  color: #f1f5f9;
+  margin-bottom: var(--space-2);
+}
+
+.honesty__intent-text {
+  font-size: var(--text-sm);
+  color: var(--color-text-on-dark-muted);
+  line-height: var(--leading-relaxed);
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 600px) {
+  .honesty__finding {
+    grid-template-columns: auto 1fr;
+    grid-template-rows: auto auto;
+  }
+
+  .honesty__finding-num {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .honesty__finding-icon {
+    grid-column: 1;
+    grid-row: 2;
+    align-self: flex-start;
+  }
+
+  .honesty__finding-body {
+    grid-column: 2;
+    grid-row: 1 / 3;
+  }
+}

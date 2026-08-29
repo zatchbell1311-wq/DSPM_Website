@@ -1,0 +1,245 @@
+/* ============================================================
+   NPM PACKAGE SECTION
+   ============================================================ */
+
+.npm-section {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.npm__layout {
+  display: grid;
+  grid-template-columns: 1fr 440px;
+  gap: var(--space-12);
+  align-items: start;
+}
+
+/* ---- Text side ---- */
+.npm__text .section-sub {
+  margin-bottom: var(--space-8);
+}
+
+.npm__features {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.npm__feature {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+}
+
+.npm__feature-icon {
+  font-size: 1.1rem;
+  color: var(--color-blue);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.npm__feature-title {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--color-navy);
+  margin-bottom: 2px;
+}
+
+.npm__feature-desc {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+  line-height: var(--leading-relaxed);
+}
+
+/* ---- npm card ---- */
+.npm__card {
+  background: var(--color-bg-section);
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.npm__card-header {
+  padding: var(--space-5) var(--space-6);
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-bg-alt);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.npm__card-pkg-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.npm__card-npm-icon {
+  background: #cc3534;
+  color: #fff;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 900;
+  letter-spacing: 0.05em;
+  padding: 2px 6px;
+  border-radius: 3px;
+}
+
+.npm__card-pkg-name {
+  font-family: var(--font-mono);
+  font-size: var(--text-base);
+  font-weight: 700;
+  color: var(--color-navy);
+}
+
+.npm__card-coming-badge {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-text-faint);
+  background: var(--color-bg-section);
+  border: 1px solid var(--color-border-mid);
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+}
+
+.npm__card-body {
+  padding: var(--space-5) var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+/* Terminal mock */
+.npm__terminal {
+  background: var(--color-bg-dark);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.npm__terminal-bar {
+  display: flex;
+  gap: 5px;
+  padding: var(--space-2) var(--space-3);
+  background: rgba(255,255,255,0.04);
+  border-bottom: 1px solid var(--color-border-dark);
+}
+
+.npm__terminal-bar span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.1);
+}
+
+.npm__terminal-content {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+}
+
+.npm__terminal-prompt {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  color: var(--color-green);
+  font-weight: 700;
+}
+
+.npm__terminal-cmd {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  color: #f1f5f9;
+}
+
+.npm__terminal-cmd--dim {
+  opacity: 0.4;
+}
+
+.npm__terminal-note {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: var(--color-text-on-dark-muted);
+  padding: var(--space-1) var(--space-4) var(--space-3);
+  font-style: italic;
+}
+
+/* Code preview */
+.npm__code-preview {
+  background: var(--color-bg-dark);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.npm__code-label {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-text-on-dark-muted);
+  padding: var(--space-2) var(--space-4);
+  border-bottom: 1px solid var(--color-border-dark);
+  background: rgba(255,255,255,0.03);
+}
+
+.npm__code {
+  padding: var(--space-4);
+  margin: 0;
+  overflow-x: auto;
+}
+
+.npm__code code {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  line-height: 1.7;
+  color: #93c5fd;
+}
+
+/* Card footer */
+.npm__card-footer {
+  padding: var(--space-5) var(--space-6);
+  border-top: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.npm__release-date {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.npm__release-label {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-faint);
+}
+
+.npm__release-val {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--color-amber);
+}
+
+.npm__btn {
+  align-self: flex-start;
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 900px) {
+  .npm__layout {
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
+  }
+
+  .npm__card {
+    max-width: 480px;
+  }
+}

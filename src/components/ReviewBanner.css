@@ -1,0 +1,72 @@
+/* ============================================================
+   REVIEW BANNER
+   ============================================================ */
+
+.review-banner {
+  background-color: var(--color-bg-section);
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+  padding: var(--space-8) var(--space-6);
+}
+
+.review-banner__inner {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+/* Icon bubble */
+.review-banner__icon {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-lg);
+  background: var(--color-blue-faint);
+  border: 1.5px solid rgba(26, 111, 206, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-blue);
+  flex-shrink: 0;
+}
+
+/* Text */
+.review-banner__text {
+  flex: 1;
+  min-width: 0;
+}
+
+.review-banner__heading {
+  font-size: var(--text-lg);
+  font-weight: 700;
+  color: var(--color-navy);
+  line-height: var(--leading-tight);
+  margin-bottom: var(--space-1);
+}
+
+.review-banner__sub {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  line-height: var(--leading-relaxed);
+}
+
+/* Button */
+.review-banner__btn {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 700px) {
+  .review-banner__inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-5);
+  }
+
+  .review-banner__btn {
+    align-self: stretch;
+    justify-content: center;
+  }
+}
